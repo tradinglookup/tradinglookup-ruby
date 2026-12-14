@@ -9,6 +9,10 @@ on:
         description: "Publish gem to rubygems.org (set true when ready)"
         type: boolean
         default: false
+      use_oidc:
+        description: "Use RubyGems OIDC Trusted Publishing instead of GEM_HOST_API_KEY"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -29,10 +33,10 @@ jobs:
       - name: Build gem
         run: gem build tradinglookup.gemspec
       - name: Publish via RubyGems OIDC Trusted Publishing
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true && secrets.GEM_HOST_API_KEY == '' }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true && inputs.use_oidc == true }}
         uses: rubygems/release-gem@v1
       - name: Publish via GEM_HOST_API_KEY secret
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true && secrets.GEM_HOST_API_KEY != '' }}
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true && inputs.use_oidc == false }}
         env:
           GEM_HOST_API_KEY: ${{ secrets.GEM_HOST_API_KEY }}
         run: gem push tradinglookup-*.gem
