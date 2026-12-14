@@ -1,0 +1,38 @@
+name: Test and Publish to RubyGems
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish gem to rubygems.org (set true when ready)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  test-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Run syntax and unit tests
+        run: |
+          find lib test -name '*.rb' -exec ruby -c {} +
+          ruby -Ilib:test -e 'Dir.glob("test/**/test_*.rb").each { |f| require File.expand_path(f) }'
+      - name: Build gem
+        run: gem build tradinglookup.gemspec
+      - name: Publish via RubyGems OIDC Trusted Publishing
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true && secrets.GEM_HOST_API_KEY == '' }}
+        uses: rubygems/release-gem@v1
+      - name: Publish via GEM_HOST_API_KEY secret
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.publish == true && secrets.GEM_HOST_API_KEY != '' }}
+        env:
+          GEM_HOST_API_KEY: ${{ secrets.GEM_HOST_API_KEY }}
+        run: gem push tradinglookup-*.gem
