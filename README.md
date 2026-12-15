@@ -58,19 +58,24 @@ puts "#{uk_crypto['count']} FCA-registered crypto platforms returned."
 | `market_hours` | `https://tradinglookup.com/data/market-hours.json` | https://tradinglookup.com/market-hours/ |
 | `uk_crypto_licence_tracker` | `https://tradinglookup.com/data/crypto-licence-uk-summary.json` and `https://tradinglookup.com/data/crypto-licence-uk.csv` | https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/ |
 
-## Canonical TradingLookup Reference URLs
+## Canonical Study & Research Hubs
 
-Direct links to verified TradingLookup open datasets, calculators, and machine documentation:
+Direct links to verified TradingLookup studies, open datasets, calculators, and machine documentation:
 
-| Surface | Canonical URL | Scope |
+| Study / Hub | Canonical URL | Scope |
 | --- | --- | --- |
-| Open Data Catalog | https://tradinglookup.com/data/ | CC BY 4.0 CSV, JSON, and Frictionless datasets with source receipts |
-| Global Markets Hub | https://tradinglookup.com/markets/ | Live market sessions, exchange schedules, and trading hours overview |
-| Economic Calendar | https://tradinglookup.com/economic-calendar/ | Scheduled central bank policy decisions and macro releases |
-| CFD Loss-Rate Disclosures | https://tradinglookup.com/brokers/cfd-loss-rates/ | Regulator-mandated retail CFD account loss rates from provider disclosures |
-| Prop Firm Tools | https://tradinglookup.com/prop-firms/tools/ | Prop firm drawdown, cost-per-payout, and pass-probability calculators |
-| MCP Server | https://tradinglookup.com/mcp | Read-only Streamable HTTP Model Context Protocol endpoint (JSON-RPC 2.0) |
-| UK Crypto Licence Tracker | https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/ | FCA cryptoasset register status and Warning List records |
+| Pass Probability Study | https://tradinglookup.com/prop-firms/pass-probability-study/ | 44.4M-path Monte Carlo pass and first-payout cost benchmarks |
+| Retail CFD Loss Rates | https://tradinglookup.com/brokers/cfd-loss-rates/ | UK FCA and EU ESMA retail CFD account loss-rate disclosures (2018-2026) |
+| State of Retail CFD Losses | https://tradinglookup.com/data/state-of-retail-cfd-losses/ | Longitudinal analysis of retail CFD investor loss persistence |
+| Prop Firm Fine Print Index | https://tradinglookup.com/prop-firms/fine-print-index/ | Mechanical 16-term disclosure score and contract-clause audit |
+| Prop Firm Payout Proof & Rules | https://tradinglookup.com/prop-firms/payout-proof/ | [Payout proof](https://tradinglookup.com/prop-firms/payout-proof/), [payout rules](https://tradinglookup.com/prop-firms/payout-rules/), and [pass/payout rates](https://tradinglookup.com/prop-firms/pass-and-payout-rates/) |
+| Prop Firm Closures & Changes | https://tradinglookup.com/prop-firms/closures-register/ | [Closures register](https://tradinglookup.com/prop-firms/closures-register/) and [rule/fee changelog](https://tradinglookup.com/prop-firms/changes/) |
+| Prop Firm Ledgers | https://tradinglookup.com/prop-firms/us-futures/ | [US Futures](https://tradinglookup.com/prop-firms/us-futures/), [Forex](https://tradinglookup.com/prop-firms/forex/), and [Crypto](https://tradinglookup.com/prop-firms/crypto/) prop firms |
+| State of Prop Firms & Price Index | https://tradinglookup.com/data/state-of-prop-firms/ | [State of Prop Firms](https://tradinglookup.com/data/state-of-prop-firms/) and [Price Index (2026-12)](https://tradinglookup.com/data/prop-firm-price-index/2026-12/) |
+| UK FCA Crypto License Tracker | https://tradinglookup.com/crypto-exchanges/uk-licence-tracker/ | FCA cryptoasset register status, [availability](https://tradinglookup.com/crypto-exchanges/availability/), [spot fees](https://tradinglookup.com/crypto-exchanges/fees/), and [perps](https://tradinglookup.com/crypto-exchanges/perps/) |
+| Economic Calendar & Market Hours | https://tradinglookup.com/economic-calendar/ | [Central bank/macro calendar](https://tradinglookup.com/economic-calendar/), [market hours](https://tradinglookup.com/market-hours/), and [holidays](https://tradinglookup.com/market-hours/holidays/) |
+| Interactive Calculators & Journals | https://tradinglookup.com/prop-firms/tools/true-cost-calculator/ | [True Cost](https://tradinglookup.com/prop-firms/tools/true-cost-calculator/), [Drawdown](https://tradinglookup.com/prop-firms/tools/drawdown-calculator/), [Consistency Rule](https://tradinglookup.com/prop-firms/tools/consistency-rule-calculator/), [Fee Curve](https://tradinglookup.com/trading-tools/fee-curve-calculator/), and [Trading Journals](https://tradinglookup.com/trading-tools/trading-journals/) |
+| Open Data Catalog & MCP Server | https://tradinglookup.com/data/ | CC BY 4.0 datasets and read-only Streamable HTTP MCP endpoint (https://tradinglookup.com/mcp) |
 
 ## Testing
 
